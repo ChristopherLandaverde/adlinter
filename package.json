@@ -24,7 +24,7 @@
     "jspdf": "^4.2.1",
     "lucide-react": "^1.14.0",
     "next": "16.4.5",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "recharts": "^3.7.0"
